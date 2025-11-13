@@ -1,0 +1,131 @@
+{
+  "ticket": [
+    {
+      "vehicleName": "444",
+      "date": "2025-10-30",
+      "phone": "4566",
+      "boxNumber": 6,
+      "id": 1
+    },
+    {
+      "vehicleName": "",
+      "date": "",
+      "phone": "",
+      "boxNumber": 4,
+      "id": 2
+    },
+    {
+      "vehicleName": "77777",
+      "date": "2025-11-02",
+      "phone": "78888",
+      "boxNumber": 6,
+      "id": 3
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-01",
+      "phone": "7777777777",
+      "boxNumber": 6,
+      "id": 4
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-05",
+      "phone": "7777777777",
+      "boxNumber": 5,
+      "id": 5
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-12",
+      "phone": "7777777777",
+      "boxNumber": 6,
+      "id": 6
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-04",
+      "phone": "7777777777",
+      "boxNumber": 6,
+      "id": 7
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-10-28",
+      "phone": "7777777777",
+      "boxNumber": 4,
+      "id": 8
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-04",
+      "phone": "7777777777",
+      "boxNumber": 2,
+      "id": 9
+    },
+    {
+      "vehicleName": "7",
+      "date": "2025-11-18",
+      "phone": "77777",
+      "boxNumber": 4,
+      "id": 10
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-06",
+      "phone": "7777777777",
+      "boxNumber": 4,
+      "id": 11
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-06",
+      "phone": "7777777777",
+      "boxNumber": 4,
+      "id": 12
+    },
+    {
+      "vehicleName": "ddd",
+      "date": "2025-11-07",
+      "phone": "7777777777",
+      "boxNumber": 5,
+      "id": 13
+    },
+    {
+      "vehicleName": "",
+      "date": "",
+      "phone": "",
+      "boxNumber": 2,
+      "id": 14
+    },
+    {
+      "vehicleName": "789",
+      "date": "2025-11-08",
+      "phone": "789456123",
+      "boxNumber": 19,
+      "id": 15
+    },
+    {
+      "vehicleName": "789",
+      "date": "2025-11-08",
+      "phone": "789456123",
+      "boxNumber": 8,
+      "id": 16
+    },
+    {
+      "vehicleName": "789",
+      "date": "2025-11-08",
+      "phone": "789456123",
+      "boxNumber": 9,
+      "id": 17
+    },
+    {
+      "vehicleName": "4567",
+      "date": "2025-11-03",
+      "phone": "9876454321",
+      "boxNumber": 5,
+      "id": 18
+    }
+  ],
+  "history": []
+}
